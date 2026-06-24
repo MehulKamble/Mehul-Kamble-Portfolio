@@ -1,0 +1,21 @@
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Log files
+*.log
+
+# Node files (if any are added later)
+node_modules/
+package-lock.json
+.npm/
+
+# IDE files (keep launch.json but ignore workspace settings if any)
+.vscode/tasks.json
+.vscode/settings.json
+.vscode/.react/
+
+# Large binaries / executables
+*.exe
+
